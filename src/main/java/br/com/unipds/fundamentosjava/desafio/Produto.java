@@ -16,7 +16,7 @@ public class Produto {
 
     private void setId(int id) {
         if (id <= 0) {
-            throw new IllegalArgumentException("Id deve ser maior que zero");
+            throw new IllegalArgumentException("Id deve ser maior que zero.");
         }
 
         this.id = id;
@@ -24,7 +24,7 @@ public class Produto {
 
     public void setNome(String nome) {
         if (nome == null || nome.isBlank()) {
-            throw new IllegalArgumentException("Nome não pode ser nulo ou em branco");
+            throw new IllegalArgumentException("Nome não pode ser nulo ou em branco.");
         }
 
         this.nome = nome;
